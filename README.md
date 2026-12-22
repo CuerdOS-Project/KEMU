@@ -1,6 +1,6 @@
 # KEMU
 
-Gestor de máquinas virtuales QEMU (PySide6) con dos ramas: clásica (QEMU) y protegida (libvirt). Ejecutar: `python3 main.py` · Instalar lanzador/icono: `./install.sh`
+Gestor de máquinas virtuales QEMU (PySide6) con dos ramas: clásica (QEMU) y protegida (libvirt).
 
 ## Estructura
 - `main.py` — punto de entrada
