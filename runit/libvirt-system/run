@@ -1,0 +1,11 @@
+#!/bin/sh
+# Servicio único de libvirt para runit.
+# No ejecutar libvirtd y virtqemud a la vez: ambos compiten por libvirtd.socket.
+set -eu
+
+if command -v libvirtd >/dev/null 2>&1; then
+    exec libvirtd --timeout 0
+fi
+
+echo 'KEMU: no se encontró libvirtd; no se inicia virtqemud por separado' >&2
+exit 1
